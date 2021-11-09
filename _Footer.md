@@ -1,1 +1,1 @@
-**©**JuniorJacki
+**©** JuniorJacki
